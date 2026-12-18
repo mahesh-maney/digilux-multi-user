@@ -1,0 +1,8 @@
+# V1 Lambda source snapshot: local reference only, never commit
+reference/
+
+# Word lock files and local artefacts
+~$*
+.DS_Store
+__pycache__/
+*.pyc
